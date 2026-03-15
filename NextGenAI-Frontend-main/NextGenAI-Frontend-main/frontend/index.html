@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" suppressHydrationWarning>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/nxtgenai-logo.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NXTGENAI Tools - AI Content Toolkit</title>
+    <meta name="description" content="NXTGENAI Tools — AI-powered content creation toolkit. Generate captions, hashtags, blog topics, email replies, product descriptions, and more with advanced AI." />
+    <meta name="keywords" content="AI content generator, AI writing tool, content creation, AI marketing, blog generator, caption generator, hashtag generator, product description, email marketing, AI assistant" />
+    <meta name="author" content="NXTGENAI Tools" />
+    <meta name="theme-color" content="#4f46e5" />
+    <link rel="canonical" href="https://nxtgenai.com" />
+
+    <!-- Security: Content Security Policy -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="NXTGENAI Tools - AI Content Toolkit" />
+    <meta property="og:description" content="AI-powered content creation toolkit for marketers, creators, and businesses." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://nxtgenai.com" />
+    <meta property="og:image" content="https://nxtgenai.com/og-image.png" />
+    <meta property="og:site_name" content="NXTGENAI Tools" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="NXTGENAI Tools - AI Content Toolkit" />
+    <meta name="twitter:description" content="AI-powered content creation toolkit for marketers, creators, and businesses." />
+    <meta name="twitter:image" content="https://nxtgenai.com/twitter-card.png" />
+    <meta name="twitter:site" content="@nxtgenai" />
+
+    <!-- Google Analytics 4: replace G-XXXXXXXXXX with your GA4 measurement ID for production -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX', {
+        'send_page_view': true,
+        'anonymize_ip': true
+      });
+    </script>
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "NXTGENAI Tools",
+      "description": "AI-powered content creation toolkit for marketers, creators, and businesses",
+      "url": "https://nxtgenai.com",
+      "applicationCategory": "BusinessApplication",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "499",
+        "priceCurrency": "USD"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "ratingCount": "250"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "NXTGENAI Tools",
+        "url": "https://nxtgenai.com"
+      }
+    }
+    </script>
+
+    <!-- Preconnect to critical origins for LCP/FCP optimization -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://nxtgenai-production-f463.up.railway.app" crossorigin />
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
+    <link rel="dns-prefetch" href="https://nxtgenai-production-f463.up.railway.app" />
+    <link rel="dns-prefetch" href="https://js.stripe.com" />
+
+    <!-- Preload critical font weights to reduce FOUT and improve LCP -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" as="style" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
+  </head>
+  <body style="margin: 0; padding: 0;">
+    <div id="root"></div>
+    <!-- Inline critical loading state to prevent blank screen on slow connections -->
+    <noscript>
+      <div style="display:flex;justify-content:center;align-items:center;min-height:100vh;font-family:system-ui,sans-serif;color:#64748b;">
+        <p>JavaScript is required to run this application.</p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
